@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging / build
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Training outputs / checkpoints
+runs/
+checkpoints/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Data / caches
+.data/
+data/
+datasets/
+.cache/
+.cache_huggingface/
+*.arrow
+*.parquet
+*.jsonl
+*.bin
+
+# Hugging Face / experiment tracking
+wandb/
+.mlflow/
+
+# Logs
+*.log
+logs/
+
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Env files
+.env
+.env.*
+!.env.example
